@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-ARG YTDLP_VERSION=2026.08.19
+ARG YTDLP_VERSION=2026.11.23
 # Keep in step with the provider image tag in compose.yaml.
 ARG BGUTIL_VERSION=2.0.0
 ARG DENO_VERSION=2.9.7
